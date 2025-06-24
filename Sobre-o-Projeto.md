@@ -1,0 +1,2 @@
+Este projeto é um site para venda online de doces, bolos e café, com foco em uma experiência simples e agradável para o cliente.
+O objetivo é facilitar pedidos pela internet, oferecendo um catálogo visual dos produtos, informações detalhadas e um sistema de carrinho de compras.
